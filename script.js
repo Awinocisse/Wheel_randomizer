@@ -15,3 +15,7 @@ nouveauBtn.addEventListener("click", () => {
 });
 });
  
+const boutonSpin = document.getElementById("btnspin");
+boutonSpin.addEventListener ("click" , () => {
+
+});
