@@ -10,6 +10,8 @@ boutonAdd.addEventListener("click", () => {
     const nouveauBtn = document.createElement("button");
     nouvelleLigne.appendChild(nouveauBtn);
     nouveauBtn.textContent = "Supprimer";
-
+nouveauBtn.addEventListener("click", () => {
+    nouvelleLigne.remove();
+});
 });
  
