@@ -24,8 +24,12 @@ Btnsup.addEventListener("click", () => {
  
 const boutonSpin = document.getElementById("btnspin");
 boutonSpin.addEventListener ("click" , () => {
-const select = liste.querySelectorAll("li");
-select.textContent = texte;
-
-
+const select = liste.querySelectorAll("span");
+if (select.length === 0) {
+    alert("Veuillez ajouter au moins une option avant de tourner la roue.");
+    return;
+}
+const randomIndex = Math.floor(Math.random() * select.length);
+const selectedOption = select[randomIndex];
+alert(`L'option sélectionnée est : ${selectedOption.textContent}`);
 });
