@@ -9,10 +9,11 @@ boutonAdd.addEventListener("click", () => {
     span.textContent = texte;
     liste.appendChild(nouvelleLigne);
     nouvelleLigne.appendChild(span);
-    const nouveauBtn = document.createElement("button");
-    nouvelleLigne.appendChild(nouveauBtn);
-    nouveauBtn.textContent = "Supprimer";
-nouveauBtn.addEventListener("click", () => {
+    champOption.value = "";
+    const Btnsup = document.createElement("button");
+    nouvelleLigne.appendChild(Btnsup);
+    Btnsup.textContent = "Supprimer";
+Btnsup.addEventListener("click", () => {
     nouvelleLigne.remove();
 });
 });
