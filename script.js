@@ -5,8 +5,10 @@ const liste = document.getElementById("liste-options");
 boutonAdd.addEventListener("click", () => {
     const texte = champOption.value;
     const nouvelleLigne = document.createElement("li");
-    nouvelleLigne.textContent = texte;
+    const span = document.createElement("span");
+    span.textContent = texte;
     liste.appendChild(nouvelleLigne);
+    nouvelleLigne.appendChild(span);
     const nouveauBtn = document.createElement("button");
     nouvelleLigne.appendChild(nouveauBtn);
     nouveauBtn.textContent = "Supprimer";
@@ -17,5 +19,8 @@ nouveauBtn.addEventListener("click", () => {
  
 const boutonSpin = document.getElementById("btnspin");
 boutonSpin.addEventListener ("click" , () => {
+const select = liste.querySelectorAll("li");
+select.textContent = texte;
+
 
 });
