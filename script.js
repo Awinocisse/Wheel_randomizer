@@ -10,6 +10,11 @@ boutonAdd.addEventListener("click", () => {
     liste.appendChild(nouvelleLigne);
     nouvelleLigne.appendChild(span);
     champOption.value = "";
+    if (texte.trim() === "") {
+        alert("Veuillez entrer une option valide.");
+        liste.removeChild(nouvelleLigne);
+        return;
+    };
     const Btnsup = document.createElement("button");
     nouvelleLigne.appendChild(Btnsup);
     Btnsup.textContent = "Supprimer";
