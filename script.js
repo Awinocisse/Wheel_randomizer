@@ -3,18 +3,17 @@ const boutonAdd = document.getElementById("btnadd");
 const liste = document.getElementById("liste-options");
 
 boutonAdd.addEventListener("click", () => {
-    const texte = champOption.value;
+    const texte = champOption.value.trim();
     const nouvelleLigne = document.createElement("li");
     const span = document.createElement("span");
+    if (texte === "") {
+        alert("Veuillez entrer une option valide.");
+        return;
+    }
     span.textContent = texte;
     liste.appendChild(nouvelleLigne);
     nouvelleLigne.appendChild(span);
     champOption.value = "";
-    if (texte.trim() === "") {
-        alert("Veuillez entrer une option valide.");
-        liste.removeChild(nouvelleLigne);
-        return;
-    };
     const Btnsup = document.createElement("button");
     nouvelleLigne.appendChild(Btnsup);
     Btnsup.textContent = "Supprimer";
